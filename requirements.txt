@@ -1,0 +1,13 @@
+pandas
+requests
+tqdm
+urllib3
+numpy
+scikit-learn
+umap-learn
+hdbscan
+sentence-transformers
+plotly
+matplotlib
+notebook
+ipykernel
