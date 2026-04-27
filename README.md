@@ -48,7 +48,7 @@ mapping_philosophy/
 │   ├── refs.csv
 │   └── ...
 ├── paper/
-│   └── NLP_term_paper_Meregalli_Riccardo.pdf
+│   └── mapping_of_philosophy_paper.pdf
 ├── requirements.txt
 └── README.md
 ```
@@ -67,7 +67,7 @@ mapping_philosophy/
 - `notebooks/analysis.ipynb`  
   Main notebook for labeling, visualization, and evaluation.
 
-- `paper/NLP_term_paper_Meregalli_Riccardo.pdf`  
+- `paper/mapping_of_philosophy_paper.pdf`  
   The accompanying paper.
 
 ## Setup
@@ -135,6 +135,6 @@ For this reason, the repository supports two modes of use:
 
 The repository accompanies the paper included in:
 
-`paper/NLP_term_paper_Meregalli_Riccardo.pdf`
+`paper/mapping_of_philosophy_paper.pdf`
 
 The paper provides the full methodological rationale, the philosophical motivation, and the interpretation of the results.
